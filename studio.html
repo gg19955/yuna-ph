@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Program — YUNA Product House</title>
+  <meta name="description" content="YUNA is placed in premium pilates, reformer, yoga and wellness studios across Australia. A considered amenity for your space.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="editorial-grid">
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="nav__logo">由奈 YUNA</a>
+      <ul class="nav__links">
+        <li><a href="index.html#ritual" class="nav__link">Ritual</a></li>
+        <li><a href="product.html" class="nav__link">Body Wash</a></li>
+        <li><a href="studio.html" class="nav__link">Studio Program</a></li>
+        <li><a href="#" class="nav__link">Cart (0)</a></li>
+      </ul>
+      <button class="nav__mobile-toggle" aria-expanded="false" aria-controls="studio-mobile-menu">Menu</button>
+    </nav>
+
+    <div class="nav__mobile-menu" id="studio-mobile-menu">
+      <a href="index.html#ritual" class="nav__link">Ritual</a>
+      <a href="product.html" class="nav__link">Body Wash</a>
+      <a href="studio.html" class="nav__link">Studio Program</a>
+      <a href="#" class="nav__link">Cart (0)</a>
+    </div>
+
+    <!-- ========== SECTION 1: HEADER ========== -->
+    <section class="grid-cell col-8 row-hero studio-hero__heading studio-hero__heading-cell" aria-label="Studio program heading">
+      <h1 class="type-hero font-weight-300">STUDIO<br>PROGRAM</h1>
+    </section>
+
+    <div class="grid-cell col-4 row-hero studio-hero__intro studio-hero__intro-cell">
+      <p class="type-body font-serif-italic">YUNA is placed in premium pilates, reformer, yoga and wellness studios across Australia. A considered amenity that tells your members you care about every detail.</p>
+    </div>
+
+    <!-- ========== SECTION 2: WHY STUDIOS ========== -->
+    <div class="grid-cell col-3 row-small studio-stat-cell">
+      <p class="type-display studio-stat__number font-weight-300">60%</p>
+      <p class="type-small studio-stat__text">of gym-goers rate establishments higher for sustainable premium amenities</p>
+    </div>
+
+    <div class="grid-cell col-3 row-small studio-stat-cell">
+      <p class="type-display studio-stat__number font-weight-300">#1</p>
+      <p class="type-small studio-stat__text">Scent is the primary emotional differentiator in wellness environments</p>
+    </div>
+
+    <div class="grid-cell col-3 row-small studio-stat-cell">
+      <p class="type-display studio-stat__number font-weight-300">0</p>
+      <p class="type-small studio-stat__text">There is no dominant premium amenity brand serving Australian studios. That space is YUNA's.</p>
+    </div>
+
+    <div class="grid-cell col-3 row-small studio-stat-cell">
+      <p class="type-display studio-stat__number font-weight-300">Daily</p>
+      <p class="type-small studio-stat__text">Every studio placement generates hundreds of brand impressions at zero ongoing cost</p>
+    </div>
+
+    <!-- ========== SECTION 3: THREE TIERS ========== -->
+    <section class="grid-cell col-4 row-medium studio-tier studio-tier-cell" aria-label="Seed partnership tier">
+      <div>
+        <p class="type-label studio-tier__name">SEED PARTNERSHIP</p>
+        <p class="type-body font-serif-italic studio-tier__description">Product gifted to 30 selected studios. No pitch. Let the product speak. Followed by a wholesale offer at two weeks.</p>
+      </div>
+      <p class="type-small studio-tier__price">From $32 per bottle (wholesale)</p>
+    </section>
+
+    <section class="grid-cell col-4 row-medium studio-tier studio-tier-cell" aria-label="Studio partner tier">
+      <div>
+        <p class="type-label studio-tier__name">STUDIO PARTNER</p>
+        <p class="type-body font-serif-italic studio-tier__description">Co-created Instagram content. YUNA supplies product for your bathrooms and contributes to a shoot at your space. Product exchange, no cash.</p>
+      </div>
+      <p class="type-small studio-tier__price">By invitation</p>
+    </section>
+
+    <section class="grid-cell col-4 row-medium studio-tier studio-tier-cell" aria-label="Amplify tier">
+      <div>
+        <p class="type-label studio-tier__name">AMPLIFY</p>
+        <p class="type-body font-serif-italic studio-tier__description">For studios with an engaged social following. Curated gift, handwritten note, no scripted brief. Authentic discovery only.</p>
+      </div>
+      <p class="type-small studio-tier__price">By selection</p>
+    </section>
+
+    <!-- ========== SECTION 4: ENQUIRY ========== -->
+    <section class="grid-cell col-6 studio-enquiry__heading studio-enquiry__heading-cell" aria-label="Enquiry information">
+      <h2 class="type-display studio-enquiry__title font-weight-300">ENQUIRE</h2>
+      <p class="type-body font-serif-italic studio-enquiry__body">Tell us about your studio. We'll be in touch within 48 hours.</p>
+    </section>
+
+    <div class="grid-cell col-6 studio-enquiry__form studio-enquiry__form-cell">
+      <form aria-label="Studio enquiry form">
+        <div class="form-group">
+          <label for="studio-name" class="sr-only">Studio name</label>
+          <input type="text" id="studio-name" class="form-input" placeholder="Studio name" required>
+        </div>
+        <div class="form-group">
+          <label for="your-name" class="sr-only">Your name</label>
+          <input type="text" id="your-name" class="form-input" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="studio-email" class="sr-only">Email</label>
+          <input type="email" id="studio-email" class="form-input" placeholder="Email" required>
+        </div>
+        <div class="form-group">
+          <label for="location" class="sr-only">Location (suburb)</label>
+          <input type="text" id="location" class="form-input" placeholder="Location (suburb)">
+        </div>
+        <div class="form-group">
+          <label for="studio-type" class="sr-only">Studio type</label>
+          <select id="studio-type" class="form-select">
+            <option value="" disabled selected>Studio type</option>
+            <option value="pilates">Pilates</option>
+            <option value="reformer">Reformer</option>
+            <option value="yoga">Yoga</option>
+            <option value="gym">Gym</option>
+            <option value="spa">Spa</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message" class="sr-only">Message</label>
+          <textarea id="message" class="form-textarea" placeholder="Message"></textarea>
+        </div>
+        <button type="submit" class="cta-button cta-button--filled">Send enquiry →</button>
+      </form>
+    </div>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="grid-cell col-12 footer-cell" aria-label="Site footer">
+      <div class="footer">
+        <div class="footer__col">
+          <p class="footer__logo">由奈 YUNA</p>
+          <p class="footer__copyright">© 2025 YUNA Product House</p>
+        </div>
+        <div class="footer__col">
+          <a href="product.html" class="footer__link">Body Wash</a>
+          <a href="#" class="footer__link">Hand Wash</a>
+          <a href="#" class="footer__link">Gift Sets</a>
+          <a href="#" class="footer__link">Refills</a>
+        </div>
+        <div class="footer__col">
+          <a href="studio.html" class="footer__link">Studio Program</a>
+          <a href="#" class="footer__link">Wholesale</a>
+          <a href="#" class="footer__link">Stockists</a>
+        </div>
+        <div class="footer__col">
+          <a href="#" class="footer__link">About</a>
+          <a href="#" class="footer__link">Ritual</a>
+          <a href="#" class="footer__link">Instagram</a>
+          <a href="#" class="footer__link">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
